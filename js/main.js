@@ -16,7 +16,7 @@ alert(123);
 document.getElementById('demo').innerHTML = "Hello from js code"  
 
 // chang style using inline style "inside atteribute of the element"
-documenT.getElementById('demo').style.textAlign="center";
+document.getElementById('demo').style.textAlign="center";
 document.getElementById('demo').style.background="red";
 
 
